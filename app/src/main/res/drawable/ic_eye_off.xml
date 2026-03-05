@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Eye-off icon — hide password toggle -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <path
+        android:strokeColor="#6B7280"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M17.94,17.94 C16.23,19.24 14.19,20 12,20 C5,20 1,12 1,12 C2.24,9.68 4.02,7.7 6.06,6.06" />
+
+    <path
+        android:strokeColor="#6B7280"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M9.9,4.24 C10.59,4.09 11.29,4 12,4 C19,4 23,12 23,12 C22.46,13.0 21.8,13.95 21.06,14.83" />
+
+    <path
+        android:strokeColor="#6B7280"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M14.12,14.12 C13.84,14.41 13.5,14.64 13.12,14.8 C12.74,14.96 12.37,15.04 12,15.04 C11.06,15.04 10.18,14.67 9.54,14.03 C8.9,13.39 8.5,12.5 8.5,11.5" />
+
+    <path
+        android:strokeColor="#6B7280"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M1,1 L23,23" />
+</vector>
+
