@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/surface"
+    android:padding="40dp">
+
+    <FrameLayout
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:background="@drawable/bg_success_icon"
+        android:layout_marginBottom="20dp">
+
+        <ImageView
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_check"
+            android:importantForAccessibility="no"/>
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Transfer Successful!"
+        android:textColor="@color/t1"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your money has been sent successfully.\nTransaction reference below."
+        android:textColor="@color/t2"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:lineSpacingMultiplier="1.6"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Detail Box -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_detail_box"
+        android:padding="16dp"
+        android:layout_marginBottom="28dp">
+
+        <include layout="@layout/item_detail_row" android:id="@+id/rowTo"/>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+        <include layout="@layout/item_detail_row" android:id="@+id/rowAmount"/>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+        <include layout="@layout/item_detail_row" android:id="@+id/rowRef"/>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+        <include layout="@layout/item_detail_row" android:id="@+id/rowDate"/>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+        <include layout="@layout/item_detail_row" android:id="@+id/rowFee"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnDone"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/bg_btn_primary"
+        android:text="Back to Home"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"/>
+
+    <Button
+        android:id="@+id/btnShare"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/bg_btn_outline"
+        android:text="Share Receipt"
+        android:textColor="@color/brand"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>

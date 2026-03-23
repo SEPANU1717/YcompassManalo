@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="input_radius">10dp</dimen>
+    <dimen name="btn_radius">10dp</dimen>
+    <dimen name="pill_radius">100dp</dimen>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="banner_page_margin">12dp</dimen>
+    <dimen name="banner_offset">16dp</dimen>
+    <dimen name="banner_corner_radius">16dp</dimen>
+</resources>

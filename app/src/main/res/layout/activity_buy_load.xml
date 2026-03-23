@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="@color/surface" android:paddingLeft="20dp" android:paddingRight="20dp"
+        android:paddingTop="16dp" android:paddingBottom="16dp" android:elevation="2dp">
+
+        <ImageButton android:id="@+id/btnBack" android:layout_width="36dp" android:layout_height="36dp"
+            android:background="@drawable/bg_back_btn" android:src="@drawable/ic_back"
+            android:padding="8dp" android:layout_marginEnd="12dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Buy Load" android:textColor="@color/t1" android:textSize="16sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="MOBILE NUMBER" android:textColor="@color/t3" android:textSize="10sp"
+                android:textStyle="bold" android:letterSpacing="0.1" android:layout_marginBottom="6dp"/>
+
+            <EditText android:layout_width="match_parent" android:layout_height="48dp"
+                android:background="@drawable/bg_input" android:paddingLeft="16dp" android:paddingRight="16dp"
+                android:hint="09XX XXX XXXX" android:textColorHint="@color/t3"
+                android:textColor="@color/t1" android:textSize="14sp" android:inputType="phone"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="SELECT NETWORK" android:textColor="@color/t3" android:textSize="11sp"
+                android:textStyle="bold" android:letterSpacing="0.1" android:layout_marginBottom="12dp"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginBottom="20dp">
+
+                <Button android:id="@+id/netGlobe"
+                    android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+                    android:background="@drawable/bg_network_selected"
+                    android:text="Globe" android:textColor="@color/brand"
+                    android:textSize="13sp" android:textStyle="bold"
+                    android:insetTop="0dp" android:insetBottom="0dp" android:layout_marginEnd="5dp"/>
+
+                <Button android:id="@+id/netSmart"
+                    android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+                    android:background="@drawable/bg_network_idle"
+                    android:text="Smart" android:textColor="@color/t2"
+                    android:textSize="13sp" android:textStyle="bold"
+                    android:insetTop="0dp" android:insetBottom="0dp" android:layout_marginEnd="5dp"/>
+
+                <Button android:id="@+id/netDito"
+                    android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+                    android:background="@drawable/bg_network_idle"
+                    android:text="DITO" android:textColor="@color/t2"
+                    android:textSize="13sp" android:textStyle="bold"
+                    android:insetTop="0dp" android:insetBottom="0dp" android:layout_marginEnd="5dp"/>
+
+                <Button android:id="@+id/netTnt"
+                    android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+                    android:background="@drawable/bg_network_idle"
+                    android:text="TNT" android:textColor="@color/t2"
+                    android:textSize="13sp" android:textStyle="bold"
+                    android:insetTop="0dp" android:insetBottom="0dp"/>
+
+            </LinearLayout>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="REGULAR LOAD" android:textColor="@color/t3" android:textSize="11sp"
+                android:textStyle="bold" android:letterSpacing="0.1" android:layout_marginBottom="12dp"/>
+
+            <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:columnCount="3" android:layout_marginBottom="16dp">
+
+                <include layout="@layout/item_load_amount" android:id="@+id/load50"
+                    android:layout_width="0dp" android:layout_columnWeight="1"
+                    android:layout_marginEnd="4dp"/>
+                <include layout="@layout/item_load_amount" android:id="@+id/load100"
+                    android:layout_width="0dp" android:layout_columnWeight="1"
+                    android:layout_marginStart="4dp" android:layout_marginEnd="4dp"/>
+                <include layout="@layout/item_load_amount" android:id="@+id/load300"
+                    android:layout_width="0dp" android:layout_columnWeight="1"
+                    android:layout_marginStart="4dp"/>
+            </GridLayout>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="DATA PROMOS" android:textColor="@color/t3" android:textSize="11sp"
+                android:textStyle="bold" android:letterSpacing="0.1" android:layout_marginBottom="12dp"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:layout_marginBottom="20dp">
+
+                <include layout="@layout/item_data_promo" android:id="@+id/promo50"
+                    android:layout_width="match_parent" android:layout_marginBottom="8dp"/>
+                <include layout="@layout/item_data_promo" android:id="@+id/promo99"
+                    android:layout_width="match_parent" android:layout_marginBottom="8dp"/>
+                <include layout="@layout/item_data_promo" android:id="@+id/promo599"
+                    android:layout_width="match_parent"/>
+            </LinearLayout>
+
+            <Button android:id="@+id/btnBuyNow"
+                android:layout_width="match_parent" android:layout_height="50dp"
+                android:background="@drawable/bg_btn_primary" android:text="Buy Now"
+                android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold"
+                android:insetTop="0dp" android:insetBottom="0dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

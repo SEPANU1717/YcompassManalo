@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/surface"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:elevation="2dp">
+        <ImageView android:id="@+id/btnBackAmount"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:background="@drawable/bg_modal_back_btn"
+            android:padding="9dp" android:src="@drawable/ic_chevron_left"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="12dp" android:text="Enter Amount"
+            android:textColor="@color/t1" android:textSize="16sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+
+            <!-- Recipient info -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:orientation="vertical" android:layout_marginBottom="8dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="TO" android:textColor="@color/t3" android:textSize="12sp"
+                    android:textStyle="bold" android:letterSpacing="0.1"/>
+                <TextView android:id="@+id/recipientLabel"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:text="Juan dela Cruz"
+                    android:textColor="@color/t1" android:textSize="16sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp" android:text="09171234567"
+                    android:textColor="@color/t3" android:textSize="12sp"/>
+            </LinearLayout>
+
+            <!-- Amount display -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:orientation="vertical"
+                android:paddingTop="20dp" android:paddingBottom="8dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="AMOUNT" android:textColor="@color/t3" android:textSize="13sp"
+                    android:textStyle="bold" android:letterSpacing="0.08" android:layout_marginBottom="6dp"/>
+                <TextView android:id="@+id/amountDisplay"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="₱0" android:textColor="@color/t1"
+                    android:textSize="42sp" android:textStyle="bold"
+                    android:letterSpacing="-0.03"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp" android:text="Available: ₱12,450.00"
+                    android:textColor="@color/t3" android:textSize="12sp"/>
+            </LinearLayout>
+
+            <!-- Note -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="NOTE (OPTIONAL)" android:textColor="@color/t3"
+                android:textSize="10sp" android:textStyle="bold" android:letterSpacing="0.1"
+                android:layout_marginTop="16dp" android:layout_marginBottom="6dp"/>
+            <EditText android:layout_width="match_parent" android:layout_height="48dp"
+                android:background="@drawable/bg_input_field"
+                android:hint="Add a message..."
+                android:paddingLeft="16dp" android:paddingRight="16dp"
+                android:textColor="@color/t1" android:textColorHint="@color/t3"
+                android:textSize="14sp"/>
+
+            <!-- Numpad -->
+            <GridLayout android:id="@+id/numpadGrid"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_numpad"
+                android:columnCount="3" android:rowCount="4"/>
+
+            <Button android:id="@+id/btnContinue"
+                android:layout_width="match_parent" android:layout_height="50dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_btn_primary"
+                android:text="Continue"
+                android:textColor="@color/white"
+                android:textSize="15sp" android:textStyle="bold"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

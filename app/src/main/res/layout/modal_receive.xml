@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/surface"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:elevation="2dp">
+        <ImageView android:id="@+id/btnBackReceive"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:background="@drawable/bg_modal_back_btn"
+            android:padding="9dp" android:src="@drawable/ic_chevron_left"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="12dp" android:text="Receive Money"
+            android:textColor="@color/t1" android:textSize="16sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_horizontal" android:orientation="vertical"
+            android:padding="32dp">
+
+            <LinearLayout android:layout_width="280dp" android:layout_height="wrap_content"
+                android:background="@drawable/bg_qr_card"
+                android:gravity="center_horizontal"
+                android:orientation="vertical" android:padding="28dp">
+
+                <TextView android:layout_width="64dp" android:layout_height="64dp"
+                    android:background="@drawable/bg_avatar_blue"
+                    android:gravity="center" android:text="MS"
+                    android:textColor="@color/brand" android:textSize="22sp" android:textStyle="bold"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp" android:text="Maria Santos"
+                    android:textColor="@color/t1" android:textSize="17sp" android:textStyle="bold"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:text="+63 917 123 4567"
+                    android:textColor="@color/t3" android:textSize="13sp"/>
+
+                <LinearLayout android:id="@+id/qrBoxReceive"
+                    android:layout_width="180dp" android:layout_height="180dp"
+                    android:layout_marginTop="16dp"
+                    android:background="@drawable/bg_qr_box"
+                    android:gravity="center" android:orientation="vertical"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp" android:gravity="center"
+                    android:lineSpacingMultiplier="1.6"
+                    android:text="Anyone can scan this to send you money"
+                    android:textColor="@color/t3" android:textSize="11sp"/>
+            </LinearLayout>
+
+            <Button android:layout_width="280dp" android:layout_height="46dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_share_btn"
+                android:text="Share QR"
+                android:textColor="@color/brand"
+                android:textSize="14sp" android:textStyle="bold"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

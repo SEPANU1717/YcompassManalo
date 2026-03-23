@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="@color/surface" android:paddingLeft="20dp" android:paddingRight="20dp"
+        android:paddingTop="16dp" android:paddingBottom="16dp" android:elevation="2dp">
+
+        <ImageButton android:id="@+id/btnBack" android:layout_width="36dp" android:layout_height="36dp"
+            android:background="@drawable/bg_back_btn" android:src="@drawable/ic_back"
+            android:padding="8dp" android:layout_marginEnd="12dp"/>
+
+        <TextView android:id="@+id/tvBillerName" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Pay Bill"
+            android:textColor="@color/t1" android:textSize="16sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ACCOUNT NUMBER" android:textColor="@color/t3"
+                android:textSize="10sp" android:textStyle="bold" android:letterSpacing="0.1"
+                android:layout_marginBottom="6dp"/>
+
+            <EditText android:layout_width="match_parent" android:layout_height="48dp"
+                android:background="@drawable/bg_input" android:paddingLeft="16dp" android:paddingRight="16dp"
+                android:hint="Enter account number" android:textColorHint="@color/t3"
+                android:textColor="@color/t1" android:textSize="14sp" android:inputType="number"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="AMOUNT DUE" android:textColor="@color/t3"
+                android:textSize="10sp" android:textStyle="bold" android:letterSpacing="0.1"
+                android:layout_marginBottom="6dp"/>
+
+            <EditText android:layout_width="match_parent" android:layout_height="64dp"
+                android:background="@drawable/bg_input" android:paddingLeft="16dp" android:paddingRight="16dp"
+                android:hint="₱0.00" android:textColorHint="@color/t3"
+                android:textColor="@color/t1" android:textSize="26sp" android:textStyle="bold"
+                android:inputType="numberDecimal" android:layout_marginBottom="16dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="BILLING PERIOD" android:textColor="@color/t3"
+                android:textSize="10sp" android:textStyle="bold" android:letterSpacing="0.1"
+                android:layout_marginBottom="6dp"/>
+
+            <EditText android:layout_width="match_parent" android:layout_height="48dp"
+                android:background="@drawable/bg_input" android:paddingLeft="16dp" android:paddingRight="16dp"
+                android:hint="e.g. November 2024" android:textColorHint="@color/t3"
+                android:textColor="@color/t1" android:textSize="14sp"
+                android:layout_marginBottom="24dp"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:background="@drawable/bg_card"
+                android:padding="16dp" android:layout_marginBottom="20dp">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:paddingTop="4dp" android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Convenience Fee"
+                        android:textColor="@color/t3" android:textSize="12sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Free" android:textColor="@color/success"
+                        android:textSize="12sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp"
+                    android:background="@color/divider"/>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:paddingTop="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Total to Pay"
+                        android:textColor="@color/t1" android:textSize="13sp" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="₱3,450.00" android:textColor="@color/t1"
+                        android:textSize="13sp" android:textStyle="bold"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <Button android:id="@+id/btnPay"
+                android:layout_width="match_parent" android:layout_height="50dp"
+                android:background="@drawable/bg_btn_primary" android:text="Pay Now"
+                android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold"
+                android:insetTop="0dp" android:insetBottom="0dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

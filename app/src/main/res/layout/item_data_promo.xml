@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="@drawable/bg_card"
+    android:paddingLeft="16dp"
+    android:paddingRight="16dp"
+    android:paddingTop="14dp"
+    android:paddingBottom="14dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView android:id="@+id/promoName" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="GoSURF99"
+            android:textColor="@color/t1" android:textSize="13sp" android:textStyle="bold"/>
+
+        <TextView android:id="@+id/promoDesc" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="3GB data • 7 days"
+            android:textColor="@color/t3" android:textSize="11sp" android:layout_marginTop="2dp"/>
+    </LinearLayout>
+
+    <TextView android:id="@+id/promoPrice" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="₱99"
+        android:textColor="@color/brand" android:textSize="15sp" android:textStyle="bold"/>
+
+</LinearLayout>

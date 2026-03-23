@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@color/surface"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp"
+        android:elevation="2dp">
+
+        <ImageButton android:id="@+id/btnBack" android:layout_width="36dp" android:layout_height="36dp"
+            android:background="@drawable/bg_back_btn" android:src="@drawable/ic_back"
+            android:padding="8dp" android:layout_marginEnd="12dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Cash In" android:textColor="@color/t1" android:textSize="16sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="CHOOSE CHANNEL" android:textColor="@color/t3" android:textSize="11sp"
+                android:textStyle="bold" android:letterSpacing="0.1" android:layout_marginBottom="12dp"/>
+
+            <!-- Channel Grid 2 columns -->
+            <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:columnCount="2" android:layout_marginBottom="20dp">
+
+                <include layout="@layout/item_channel" android:id="@+id/ch_bdo"
+                    android:layout_width="0dp" android:layout_columnWeight="1"
+                    android:layout_marginEnd="5dp" android:layout_marginBottom="10dp"/>
+                <include layout="@layout/item_channel" android:id="@+id/ch_bpi"
+                    android:layout_width="0dp" android:layout_columnWeight="1"
+                    android:layout_marginStart="5dp" android:layout_marginBottom="10dp"/>
+                <include layout="@layout/item_channel" android:id="@+id/ch_metro"
+                    android:layout_width="0dp" android:layout_columnWeight="1"
+                    android:layout_marginEnd="5dp" android:layout_marginBottom="10dp"/>
+                <include layout="@layout/item_channel" android:id="@+id/ch_union"
+                    android:layout_width="0dp" android:layout_columnWeight="1"
+                    android:layout_marginStart="5dp" android:layout_marginBottom="10dp"/>
+                <include layout="@layout/item_channel" android:id="@+id/ch_7eleven"
+                    android:layout_width="0dp" android:layout_columnWeight="1"
+                    android:layout_marginEnd="5dp"/>
+                <include layout="@layout/item_channel" android:id="@+id/ch_bayad"
+                    android:layout_width="0dp" android:layout_columnWeight="1"
+                    android:layout_marginStart="5dp"/>
+            </GridLayout>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="QUICK AMOUNTS" android:textColor="@color/t3" android:textSize="11sp"
+                android:textStyle="bold" android:letterSpacing="0.1" android:layout_marginBottom="12dp"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginBottom="16dp">
+
+                <Button android:id="@+id/preset100" android:layout_width="wrap_content" android:layout_height="36dp"
+                    android:background="@drawable/bg_preset_chip" android:text="₱100"
+                    android:textColor="@color/t1" android:textSize="13sp" android:textStyle="bold"
+                    android:paddingLeft="14dp" android:paddingRight="14dp"
+                    android:insetTop="0dp" android:insetBottom="0dp" android:layout_marginEnd="8dp"/>
+
+                <Button android:id="@+id/preset200" android:layout_width="wrap_content" android:layout_height="36dp"
+                    android:background="@drawable/bg_preset_chip" android:text="₱200"
+                    android:textColor="@color/t1" android:textSize="13sp" android:textStyle="bold"
+                    android:paddingLeft="14dp" android:paddingRight="14dp"
+                    android:insetTop="0dp" android:insetBottom="0dp" android:layout_marginEnd="8dp"/>
+
+                <Button android:id="@+id/preset500" android:layout_width="wrap_content" android:layout_height="36dp"
+                    android:background="@drawable/bg_preset_chip" android:text="₱500"
+                    android:textColor="@color/brand" android:textSize="13sp" android:textStyle="bold"
+                    android:paddingLeft="14dp" android:paddingRight="14dp"
+                    android:insetTop="0dp" android:insetBottom="0dp" android:layout_marginEnd="8dp"/>
+
+                <Button android:id="@+id/preset1000" android:layout_width="wrap_content" android:layout_height="36dp"
+                    android:background="@drawable/bg_preset_chip" android:text="₱1,000"
+                    android:textColor="@color/t1" android:textSize="13sp" android:textStyle="bold"
+                    android:paddingLeft="14dp" android:paddingRight="14dp"
+                    android:insetTop="0dp" android:insetBottom="0dp"/>
+
+            </LinearLayout>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="OR ENTER AMOUNT" android:textColor="@color/t3" android:textSize="10sp"
+                android:textStyle="bold" android:letterSpacing="0.1" android:layout_marginBottom="6dp"/>
+
+            <EditText android:id="@+id/etAmount"
+                android:layout_width="match_parent" android:layout_height="64dp"
+                android:background="@drawable/bg_input"
+                android:paddingLeft="16dp" android:paddingRight="16dp"
+                android:hint="₱0.00" android:textColorHint="@color/t3"
+                android:textColor="@color/t1" android:textSize="26sp" android:textStyle="bold"
+                android:inputType="numberDecimal" android:layout_marginBottom="16dp"/>
+
+            <Button android:id="@+id/btnProceed"
+                android:layout_width="match_parent" android:layout_height="50dp"
+                android:background="@drawable/bg_btn_primary" android:text="Proceed to Cash In"
+                android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold"
+                android:insetTop="0dp" android:insetBottom="0dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

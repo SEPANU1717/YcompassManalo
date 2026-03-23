@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_channel_card"
+    android:padding="16dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <FrameLayout
+        android:id="@+id/chIconFrame"
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:background="@drawable/bg_icon_blue"
+        android:layout_marginBottom="8dp">
+
+        <ImageView
+            android:id="@+id/chIcon"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no"/>
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/chName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Channel"
+        android:textColor="@color/t1"
+        android:textSize="13sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/chFee"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Free • Instant"
+        android:textColor="@color/t3"
+        android:textSize="10sp"/>
+
+</LinearLayout>

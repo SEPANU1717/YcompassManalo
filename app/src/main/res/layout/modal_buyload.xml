@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/surface"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:elevation="2dp">
+        <ImageView android:id="@+id/btnBackBuyload"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:background="@drawable/bg_modal_back_btn"
+            android:padding="9dp" android:src="@drawable/ic_chevron_left"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="12dp" android:text="Buy Load"
+            android:textColor="@color/t1" android:textSize="16sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="MOBILE NUMBER" android:textColor="@color/t3"
+                android:textSize="10sp" android:textStyle="bold" android:letterSpacing="0.1"
+                android:layout_marginBottom="6dp"/>
+            <EditText android:layout_width="match_parent" android:layout_height="48dp"
+                android:background="@drawable/bg_input_field"
+                android:hint="09XX XXX XXXX"
+                android:inputType="phone"
+                android:paddingLeft="16dp" android:paddingRight="16dp"
+                android:textColor="@color/t1" android:textColorHint="@color/t3"
+                android:textSize="14sp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="SELECT NETWORK" android:textColor="@color/t3"
+                android:textSize="11sp" android:textStyle="bold" android:letterSpacing="0.1"
+                android:layout_marginTop="16dp" android:layout_marginBottom="12dp"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <Button android:layout_width="0dp" android:layout_height="48dp"
+                    android:layout_weight="1" android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_btn_primary"
+                    android:text="Globe" android:textColor="@color/white"
+                    android:textSize="13sp" android:textStyle="bold"/>
+                <Button android:layout_width="0dp" android:layout_height="48dp"
+                    android:layout_weight="1" android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_preset_chip_inactive"
+                    android:text="Smart" android:textColor="@color/t2"
+                    android:textSize="13sp" android:textStyle="bold"/>
+                <Button android:layout_width="0dp" android:layout_height="48dp"
+                    android:layout_weight="1" android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_preset_chip_inactive"
+                    android:text="DITO" android:textColor="@color/t2"
+                    android:textSize="13sp" android:textStyle="bold"/>
+                <Button android:layout_width="0dp" android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_preset_chip_inactive"
+                    android:text="TNT" android:textColor="@color/t2"
+                    android:textSize="13sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="REGULAR LOAD" android:textColor="@color/t3"
+                android:textSize="11sp" android:textStyle="bold" android:letterSpacing="0.1"
+                android:layout_marginTop="20dp" android:layout_marginBottom="12dp"/>
+
+            <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:columnCount="3">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_columnWeight="1" android:layout_margin="4dp"
+                    android:background="@drawable/bg_channel_card"
+                    android:gravity="center" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="₱50" android:textColor="@color/t1"
+                        android:textSize="18sp" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp" android:text="3 days valid"
+                        android:textColor="@color/t3" android:textSize="10sp"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_columnWeight="1" android:layout_margin="4dp"
+                    android:background="@drawable/bg_channel_card_selected"
+                    android:gravity="center" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="₱100" android:textColor="@color/brand"
+                        android:textSize="18sp" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp" android:text="7 days valid"
+                        android:textColor="@color/brand" android:textSize="10sp"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_columnWeight="1" android:layout_margin="4dp"
+                    android:background="@drawable/bg_channel_card"
+                    android:gravity="center" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="₱300" android:textColor="@color/t1"
+                        android:textSize="18sp" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp" android:text="30 days valid"
+                        android:textColor="@color/t3" android:textSize="10sp"/>
+                </LinearLayout>
+            </GridLayout>
+
+            <Button android:id="@+id/btnBuyNow"
+                android:layout_width="match_parent" android:layout_height="50dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/bg_btn_primary"
+                android:text="Buy Now"
+                android:textColor="@color/white"
+                android:textSize="15sp" android:textStyle="bold"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

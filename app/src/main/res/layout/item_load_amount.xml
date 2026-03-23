@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/bg_channel_card"
+    android:padding="14dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <TextView
+        android:id="@+id/loadAmt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="₱100"
+        android:textColor="@color/t1"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/loadValidity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="7 days valid"
+        android:textColor="@color/t3"
+        android:textSize="10sp"/>
+
+</LinearLayout>
